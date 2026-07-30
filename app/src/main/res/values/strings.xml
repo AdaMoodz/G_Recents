@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AdaModz_CityRayRecents</string>
+    <string name="notification_title">AdaModz CityRay Recents is ready</string>
+    <string name="notification_text">Tap the AdaModz bubble to open Geely Recents.</string>
+</resources>
